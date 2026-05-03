@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top Up Game Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Top Up Game Store</h1>
+        <p>Murah • Cepat • Aman</p>
+    </header>
+
+    <!-- Container -->
+    <div class="container">
+
+        <!-- Pilih Game -->
+        <div class="card">
+            <h2>Pilih Game</h2>
+            <select id="game">
+                <option value="">-- Pilih Game --</option>
+                <option value="ml">Mobile Legends</option>
+                <option value="ff">Free Fire</option>
+                <option value="pubg">PUBG Mobile</option>
+            </select>
+        </div>
+
+        <!-- ID Player -->
+        <div class="card">
+            <h2>ID Player</h2>
+            <input type="text" id="playerId" placeholder="Masukkan ID">
+        </div>
+
+        <!-- Pilih Nominal -->
+        <div class="card">
+            <h2>Pilih Nominal</h2>
+            <select id="nominal">
+                <option value="">-- Pilih Nominal --</option>
+                <option value="10">10 Diamond</option>
+                <option value="50">50 Diamond</option>
+                <option value="100">100 Diamond</option>
+            </select>
+        </div>
+
+        <!-- Tombol -->
+        <button onclick="prosesTopUp()">Beli Sekarang</button>
+
+        <!-- Hasil -->
+        <div id="hasil"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<!-- Metode Pembayaran -->
+<div class="card">
+    <h2>Metode Pembayaran</h2>
+    <select id="pembayaran">
+        <option value="">-- Pilih Pembayaran --</option>
+        <option value="dana">DANA</option>
+        <option value="ovo">OVO</option>
+        <option value="gopay">GoPay</option>
+        <option value="qris">QRIS</option>
+    </select>
+</div>
+<button onclick="bayarDana()">💳 Bayar via DANA</button>
+<p id="notifCopy"></p>

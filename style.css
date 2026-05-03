@@ -1,0 +1,114 @@
+/* Reset dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Background */
+body {
+    background: linear-gradient(135deg, #1e1e2f, #2c2c54);
+    color: white;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+header h1 {
+    color: #00ffd5;
+}
+
+header p {
+    color: #aaa;
+}
+
+/* Container */
+.container {
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Card */
+.card {
+    background: #2f2f4f;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.card h2 {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+/* Input & Select */
+input, select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #00ffd5;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #00c2a8;
+}
+
+/* Hasil */
+#hasil {
+    margin-top: 20px;
+    padding: 10px;
+    background: #1a1a2e;
+    border-radius: 10px;
+    text-align: center;
+}select:hover, input:hover {
+    background: #44446a;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+.card {
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+#notifCopy {
+    margin-top: 10px;
+    color: #00ffd5;
+    font-size: 14px;
+}
+
+button:last-of-type {
+    margin-top: 10px;
+    background: #008cff;
+    color: white;
+}
+
+button:last-of-type:hover {
+    background: #006edc;
+}
